@@ -7,7 +7,7 @@ test('test', async ({ page }) => {
     await consentButton.click();
   } else {
     console.log('GDPR does not apply.');
-  } 
+  }
   await page.getByRole('link', { name: ' Products' }).click();
   const searchBar = page.getByPlaceholder('Search Product');
   await expect(searchBar).toBeVisible();
