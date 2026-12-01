@@ -1,0 +1,11 @@
+{
+  "name": "takehome",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "checkly": "latest"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
